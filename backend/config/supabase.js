@@ -1,14 +1,13 @@
-
 const { createClient } = require("@supabase/supabase-js");
 require("dotenv").config();
 
-// Get credentials from the .env file
+// .env file bata credentials line
 const supabaseUrl = process.env.SUPABASE_URL;
 const supabaseKey = process.env.SUPABASE_KEY;
 
-// Check whether credentials exist
+// validate credentials
 if (!supabaseUrl || !supabaseKey) {
-    throw new Error("Supabase credentials are missing. Check your .env file.");
+  throw new Error("Supabase credentials are missing. Check your .env file.");
 }
 
 // Create Supabase client
